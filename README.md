@@ -2,7 +2,7 @@
 
 Final Project Brand Identity & Guidelines · **Route B / Original Brand** · Versi 1.0 · Desember 2026
 
-📄 **Dokumen utama:** [Gumiceli-Brand-Guidelines.pdf](Gumiceli-Brand-Guidelines.pdf) (29 halaman)
+📄 **Dokumen utama:** [Gumiceli-Brand-Guidelines.pdf](Gumiceli-Brand-Guidelines.pdf) (30 halaman)
 🌐 **Versi web:** https://marcelinolaloan05-a11y.github.io/Celigumi.com/
 
 ---
@@ -50,18 +50,18 @@ Akrab dan hangat seperti barista favorit. Pakai "kamu" di media sosial dan "Anda
 Contoh: *"Croissant baru keluar oven. Mampir sebentar?"* *(hlm. 22)*
 
 ### 9. Brand Applications (≥ 4 media)
-Kemasan (gelas, kantong kraft, kotak kue, **mockup kemasan takeaway**) · media sosial · signage & menu · kartu loyalitas, kartu nama, tombol web. *(hlm. 23–27)*
+Kemasan (gelas, kantong kraft, kotak kue, **mockup kemasan takeaway**) · **mockup splash screen aplikasi** · media sosial · signage & menu · kartu loyalitas, kartu nama, tombol web. *(hlm. 23–28)*
 
 ### 10. Dokumentasi & AI Disclosure
 Semua aset tersedia sebagai SVG (vector) dan PNG transparan.
-AI dipakai untuk eksplorasi awal logo. Hasil mentah ([raw-ai-logo.jpg](raw-ai-logo.jpg)) digambar ulang menjadi vector, warnanya dikunci ke palet, dan wordmark diganti dengan font berlisensi. *(hlm. 28–29)*
+AI dipakai untuk eksplorasi awal logo. Hasil mentah ([raw-ai-logo.jpg](raw-ai-logo.jpg)) digambar ulang menjadi vector, warnanya dikunci ke palet, dan wordmark diganti dengan font berlisensi. *(hlm. 29–30)*
 
 ---
 
 ## Isi Repository
 | File | Keterangan |
 |---|---|
-| `Gumiceli-Brand-Guidelines.pdf` | Brand Guidelines (29 hlm) |
+| `Gumiceli-Brand-Guidelines.pdf` | Brand Guidelines (30 hlm) |
 | `guidelines-source.html` | File sumber yang bisa diedit |
 | `index.html` | Panduan versi web (GitHub Pages) |
 | `gumiceli-logo-utama.svg / .png` | Logo utama |
@@ -70,6 +70,7 @@ AI dipakai untuk eksplorasi awal logo. Hasil mentah ([raw-ai-logo.jpg](raw-ai-lo
 | `gumiceli-logo-satu-warna.svg / .png` | Monochrome |
 | `gumiceli-logo-latar-gelap.svg / .png` | Untuk latar gelap |
 | `mockup-kemasan.jpg` | Mockup kemasan takeaway |
+| `mockup-digital.jpg` | Mockup splash screen aplikasi |
 | `raw-ai-logo.jpg` | Output AI mentah (bukti proses) |
 
 ## Checklist Pengumpulan
