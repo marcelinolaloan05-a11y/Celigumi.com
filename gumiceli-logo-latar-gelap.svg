@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 610"><rect width="512" height="610" fill="#3B1F14"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="256" cy="270" r="182" fill="none" stroke="#FBF7F0" stroke-width="9"/>
+ <circle cx="256" cy="270" r="168" fill="none" stroke="#FBF7F0" stroke-width="3"/>
+ <path d="M96 200 A182 182 0 0 1 140 140 M372 140 A182 182 0 0 1 416 200 M90 330 A182 182 0 0 0 130 400 M382 400 A182 182 0 0 0 422 330" fill="none" stroke="#FBF7F0" stroke-width="4" stroke-dasharray="2 14"/>
+ <!-- pastry ring -->
+ <g fill="#3B1F14" stroke="#FBF7F0" stroke-width="6">
+  <ellipse cx="170" cy="320" rx="42" ry="36"/><ellipse cx="342" cy="320" rx="42" ry="36"/>
+  <ellipse cx="205" cy="350" rx="44" ry="40"/><ellipse cx="307" cy="350" rx="44" ry="40"/>
+  <ellipse cx="256" cy="360" rx="48" ry="44"/>
+ </g>
+ <g fill="none" stroke="#FBF7F0" stroke-width="3" opacity=".45">
+  <path d="M190 340 q10 -12 22 -6 M240 352 q14 -14 30 -4 M296 342 q12 -10 24 -2"/>
+ </g>
+ <!-- cup -->
+ <path d="M327 228 q48 -6 46 34 q-2 38 -56 40" fill="none" stroke="#FBF7F0" stroke-width="9"/>
+ <path d="M327 228 q40 -2 38 32 q-2 30 -48 34" fill="none" stroke="#3B1F14" stroke-width="4"/>
+ <path d="M175 215 h162 q0 95 -46 112 h-70 q-46 -17 -46 -112z" fill="#3B1F14" stroke="#FBF7F0" stroke-width="7"/>
+ <path d="M186 232 q4 70 38 88" fill="none" stroke="#3B1F14" stroke-width="8"/>
+ <ellipse cx="256" cy="215" rx="81" ry="20" fill="#3B1F14" stroke="#FBF7F0" stroke-width="7"/>
+ <ellipse cx="256" cy="217" rx="68" ry="14" fill="#FBF7F0"/>
+ <path d="M226 216 q30 -10 58 2" fill="none" stroke="#FBF7F0" stroke-width="3" opacity=".7"/>
+ <!-- steam heart -->
+ <path d="M248 196 q-20 -28 -6 -52 q12 -20 -6 -40 q-14 -16 -26 -2 q-14 18 8 38 l36 34" fill="none" stroke="#FBF7F0" stroke-width="7"/>
+ <path d="M264 196 q20 -28 6 -52 q-12 -20 6 -40 q14 -16 26 -2 q14 18 -8 38" fill="none" stroke="#FBF7F0" stroke-width="7"/>
+ <!-- beans -->
+ <g fill="#FBF7F0" stroke="#FBF7F0" stroke-width="3">
+  <ellipse cx="296" cy="96" rx="13" ry="17" transform="rotate(25 296 96)"/>
+  <ellipse cx="132" cy="262" rx="13" ry="17" transform="rotate(-30 132 262)"/>
+ </g>
+ <path d="M291 84 q8 12 10 24 M127 250 q-6 12 9 24" stroke="#3B1F14" stroke-width="3" fill="none"/>
+ <circle cx="150" cy="222" r="4" fill="#FBF7F0"/><circle cx="140" cy="300" r="3" fill="#FBF7F0"/>
+ <!-- wheat -->
+ <g stroke="#FBF7F0" stroke-width="3" fill="#3B1F14">
+  <path d="M372 190 L338 140" fill="none"/>
+  <ellipse cx="345" cy="148" rx="5" ry="10" transform="rotate(-35 345 148)"/>
+  <ellipse cx="356" cy="160" rx="5" ry="10" transform="rotate(-35 356 160)"/>
+  <ellipse cx="337" cy="158" rx="5" ry="10" transform="rotate(55 337 158)"/>
+  <ellipse cx="349" cy="171" rx="5" ry="10" transform="rotate(55 349 171)"/>
+  <ellipse cx="336" cy="135" rx="5" ry="10" transform="rotate(-35 336 135)"/>
+ </g>
+</g><text x="256" y="530" text-anchor="middle" font-family="Fraunces, 'Cooper Black', Georgia, serif" font-weight="800" font-size="84" fill="#FBF7F0">Gumiceli</text>
+<text x="256" y="575" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="500" font-size="24" letter-spacing="5" fill="#FBF7F0">COFFEE &amp; BAKERY</text></svg>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gumiceli Coffee &amp; Bakery — Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#3B1F14;--roast:#6B3A22;--caramel:#C8873E;--crust:#E0A458;--latte:#F3E3CC;--cream:#FBF7F0;--ink:#2A1A12;--muted:#7A6457}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;color:var(--espresso);line-height:1.15}
+nav{position:sticky;top:0;background:rgba(251,247,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--latte);z-index:10}
+nav ul{display:flex;gap:1.2rem;list-style:none;max-width:1100px;margin:auto;padding:.8rem 1.5rem;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--roast);text-decoration:none;font-size:.88rem;font-weight:500}
+nav a:hover{color:var(--caramel)}
+section{max-width:1100px;margin:auto;padding:4.5rem 1.5rem;border-bottom:1px solid var(--latte)}
+.eyebrow{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--caramel);font-weight:600;margin-bottom:.6rem}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+h3{font-size:1.2rem;margin-bottom:.5rem}
+p.lead{max-width:680px;color:var(--muted);font-size:1.05rem;margin-bottom:2rem}
+.hero{text-align:center;padding:5rem 1.5rem;background:radial-gradient(circle at 50% 30%,#fff 0,var(--cream) 60%)}
+.hero img{width:min(340px,80%);border-radius:24px;box-shadow:0 20px 50px rgba(59,31,20,.12)}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);margin-top:2rem}
+.hero p{color:var(--muted);margin-top:.5rem}
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#fff;border:1px solid var(--latte);border-radius:16px;padding:1.5rem}
+.swatch{border-radius:16px;overflow:hidden;border:1px solid var(--latte);background:#fff}
+.swatch .c{height:120px}
+.swatch .i{padding:1rem;font-size:.85rem}
+.swatch b{display:block;font-size:1rem;color:var(--espresso);margin-bottom:.2rem}
+.swatch code{color:var(--muted);font-size:.8rem}
+.do,.dont{border-radius:16px;padding:1.5rem;background:#fff;border:1px solid var(--latte)}
+.do h3{color:#3d7a3a}.dont h3{color:#b23b2a}
+ul.list{padding-left:1.2rem}ul.list li{margin:.35rem 0}
+.logo-box{display:flex;align-items:center;justify-content:center;height:220px;border-radius:16px;overflow:hidden}
+.logo-box img{height:100%;object-fit:cover}
+.mono{background:var(--espresso)}
+.mono img{filter:grayscale(1) invert(1) brightness(1.6) contrast(1.2);mix-blend-mode:screen}
+.clear{position:relative;background:#fff;border:2px dashed var(--caramel)}
+.clear img{height:70%}
+.type-sample{font-family:Fraunces,serif;font-size:3.5rem;font-weight:800;color:var(--espresso)}
+.type-sub{letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--latte);font-size:.9rem}
+th{background:var(--latte);color:var(--espresso)}
+.mock{border-radius:16px;padding:2rem;min-height:200px;display:flex;flex-direction:column;justify-content:space-between}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.9rem}
+.bar{display:flex;height:40px;border-radius:12px;overflow:hidden;margin-top:1rem}
+footer{text-align:center;padding:3rem 1rem;color:var(--muted);font-size:.85rem}
+@media print{nav{display:none}section{page-break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<nav><ul>
+<li><a href="#cerita">Cerita Brand</a></li><li><a href="#logo">Logo</a></li><li><a href="#warna">Warna</a></li>
+<li><a href="#tipografi">Tipografi</a></li><li><a href="#ikon">Elemen Visual</a></li><li><a href="#suara">Tone of Voice</a></li>
+<li><a href="#aplikasi">Aplikasi</a></li><li><a href="#larangan">Do &amp; Don't</a></li>
+</ul></nav>
+
+<header class="hero">
+  <img src="assets/logo.jpg" alt="Logo Gumiceli Coffee & Bakery">
+  <h1>Brand Guidelines</h1>
+  <p>Gumiceli Coffee &amp; Bakery · Versi 1.0 · Desember 2026</p>
+</header>
+
+<section id="cerita">
+  <div class="eyebrow">01 — Cerita Brand</div>
+  <h2>Hangat, akrab, dan dibuat dengan hati.</h2>
+  <p class="lead">Gumiceli adalah tempat secangkir kopi yang baru diseduh bertemu roti yang baru keluar dari oven. Logo kami menggambarkan momen itu: uap kopi yang membentuk hati, cangkir yang beristirahat di atas pastry keemasan, dan butir gandum sebagai tanda bahan yang jujur.</p>
+  <div class="grid">
+    <div class="card"><h3>Misi</h3><p>Menyajikan kopi dan roti berkualitas setiap hari, dengan pelayanan yang membuat setiap tamu merasa di rumah.</p></div>
+    <div class="card"><h3>Nilai</h3><ul class="list"><li>Kehangatan</li><li>Kesegaran</li><li>Keahlian tangan</li><li>Kebersamaan</li></ul></div>
+    <div class="card"><h3>Kepribadian</h3><p>Ramah, tulus, sedikit nostalgia, dan selalu menggugah selera — tidak pernah kaku atau mewah berlebihan.</p></div>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="eyebrow">02 — Logo</div>
+  <h2>Logo utama</h2>
+  <p class="lead">Logo terdiri dari <b>emblem</b> (cangkir, uap berbentuk hati, biji kopi, gandum, dan pastry dalam lingkaran ganda) dan <b>wordmark</b> "Gumiceli" dengan tagline "Coffee &amp; Bakery". Gunakan versi utama kapan pun memungkinkan.</p>
+  <div class="grid">
+    <div><div class="logo-box" style="background:var(--cream);border:1px solid var(--latte)"><img src="assets/logo.jpg" alt=""></div><p style="margin-top:.6rem"><b>Versi utama</b> — di atas latar krem/terang.</p></div>
+    <div><div class="logo-box mono"><img src="assets/logo.jpg" alt=""></div><p style="margin-top:.6rem"><b>Versi satu warna</b> — krem di atas Espresso, untuk stempel, sablon, dan latar gelap.</p></div>
+    <div><div class="logo-box clear"><img src="assets/logo.jpg" alt=""></div><p style="margin-top:.6rem"><b>Ruang aman</b> — sisakan jarak minimal setinggi huruf "G" di semua sisi.</p></div>
+  </div>
+  <div class="grid" style="margin-top:2rem">
+    <div class="card"><h3>Ukuran minimum</h3><p>Logo lengkap: lebar 30 mm (cetak) / 120 px (digital).<br>Emblem saja: 12 mm / 48 px.</p></div>
+    <div class="card"><h3>Variasi tata letak</h3><p><b>Vertikal</b> (utama), <b>horizontal</b> (emblem di kiri, wordmark di kanan untuk signage &amp; header web), dan <b>emblem saja</b> (ikon media sosial, stiker, cap kemasan).</p></div>
+  </div>
+</section>
+
+<section id="warna">
+  <div class="eyebrow">03 — Palet Warna</div>
+  <h2>Warna dari kopi dan oven</h2>
+  <p class="lead">Palet diambil langsung dari logo. Espresso dan Cream adalah warna dasar; Caramel dan Crust menjadi aksen yang hangat.</p>
+  <div class="grid">
+    <div class="swatch"><div class="c" style="background:#3B1F14"></div><div class="i"><b>Espresso</b><code>HEX #3B1F14 · RGB 59 31 20<br>CMYK 0 47 66 77</code><p>Teks utama, wordmark</p></div></div>
+    <div class="swatch"><div class="c" style="background:#6B3A22"></div><div class="i"><b>Dark Roast</b><code>HEX #6B3A22 · RGB 107 58 34<br>CMYK 0 46 68 58</code><p>Teks sekunder, garis</p></div></div>
+    <div class="swatch"><div class="c" style="background:#C8873E"></div><div class="i"><b>Caramel</b><code>HEX #C8873E · RGB 200 135 62<br>CMYK 0 33 69 22</code><p>Aksen, tombol, uap</p></div></div>
+    <div class="swatch"><div class="c" style="background:#E0A458"></div><div class="i"><b>Golden Crust</b><code>HEX #E0A458 · RGB 224 164 88<br>CMYK 0 27 61 12</code><p>Highlight, ilustrasi</p></div></div>
+    <div class="swatch"><div class="c" style="background:#F3E3CC"></div><div class="i"><b>Latte</b><code>HEX #F3E3CC · RGB 243 227 204<br>CMYK 0 7 16 5</code><p>Panel, kartu, garis halus</p></div></div>
+    <div class="swatch"><div class="c" style="background:#FBF7F0"></div><div class="i"><b>Cream</b><code>HEX #FBF7F0 · RGB 251 247 240<br>CMYK 0 2 4 2</code><p>Latar utama</p></div></div>
+  </div>
+  <h3 style="margin-top:2.5rem">Proporsi penggunaan</h3>
+  <div class="bar"><div style="flex:55;background:#FBF7F0;border:1px solid #F3E3CC"></div><div style="flex:20;background:#3B1F14"></div><div style="flex:12;background:#F3E3CC"></div><div style="flex:8;background:#C8873E"></div><div style="flex:5;background:#E0A458"></div></div>
+  <p style="color:var(--muted);font-size:.85rem;margin-top:.5rem">Cream 55% · Espresso 20% · Latte 12% · Caramel 8% · Golden Crust 5%</p>
+  <h3 style="margin-top:2rem">Kombinasi kontras yang aman</h3>
+  <table><tr><th>Teks</th><th>Latar</th><th>Kegunaan</th></tr>
+  <tr><td>Espresso</td><td>Cream / Latte</td><td>Semua teks — kontras sangat tinggi</td></tr>
+  <tr><td>Cream</td><td>Espresso / Dark Roast</td><td>Banner, menu papan gelap</td></tr>
+  <tr><td>Espresso</td><td>Caramel / Golden Crust</td><td>Tombol, label harga</td></tr>
+  <tr><td>Caramel</td><td>Cream</td><td>Hanya judul besar (≥ 24 px), bukan teks paragraf</td></tr></table>
+</section>
+
+<section id="tipografi">
+  <div class="eyebrow">04 — Tipografi</div>
+  <h2>Serif yang ramah, sans yang bersih</h2>
+  <p class="lead">Wordmark menggunakan serif tebal berkarakter hangat. Untuk materi brand, gunakan pasangan berikut (keduanya gratis di Google Fonts).</p>
+  <div class="grid">
+    <div class="card"><div class="eyebrow">Judul — Fraunces Bold/ExtraBold</div><div class="type-sample">Gumiceli</div><p>Aa Bb Cc 0123456789</p><p style="color:var(--muted);font-size:.85rem;margin-top:.5rem">Alternatif: Recoleta, Cooper, Georgia Bold</p></div>
+    <div class="card"><div class="eyebrow">Teks &amp; tagline — Inter</div><p class="type-sub" style="font-size:1.4rem;color:var(--espresso)">Coffee &amp; Bakery</p><p style="margin-top:.8rem">Roti dipanggang setiap pagi, kopi diseduh sesuai pesanan. Regular 400 untuk teks, Medium 500 &amp; SemiBold 600 untuk penekanan.</p><p style="color:var(--muted);font-size:.85rem;margin-top:.5rem">Alternatif: Helvetica, Arial</p></div>
+  </div>
+  <h3 style="margin-top:2rem">Hierarki</h3>
+  <table><tr><th>Level</th><th>Font</th><th>Ukuran (web)</th><th>Catatan</th></tr>
+  <tr><td>H1</td><td>Fraunces 800</td><td>48–64 px</td><td>Espresso, rapat 1.1</td></tr>
+  <tr><td>H2</td><td>Fraunces 600</td><td>32–40 px</td><td>Espresso</td></tr>
+  <tr><td>Label / Eyebrow</td><td>Inter 600</td><td>12 px</td><td>HURUF BESAR, spasi 0.18em, Caramel</td></tr>
+  <tr><td>Paragraf</td><td>Inter 400</td><td>16 px</td><td>Spasi baris 1.6</td></tr>
+  <tr><td>Harga</td><td>Fraunces 600</td><td>18–24 px</td><td>Format: Rp 28.000</td></tr></table>
+</section>
+
+<section id="ikon">
+  <div class="eyebrow">05 — Elemen Visual</div>
+  <h2>Ilustrasi &amp; fotografi</h2>
+  <div class="grid">
+    <div class="card"><h3>Gaya garis</h3><p>Garis tebal berwarna Espresso dengan ujung membulat, isi warna datar dengan sedikit gradasi lembut — sama seperti emblem.</p></div>
+    <div class="card"><h3>Motif pendukung</h3><ul class="list"><li>Uap berbentuk hati</li><li>Biji kopi</li><li>Tangkai gandum</li><li>Lingkaran ganda &amp; garis busur putus-putus</li></ul><p style="margin-top:.5rem">Gunakan sebagai pola kemasan atau ornamen sudut, dengan opasitas 10–30%.</p></div>
+    <div class="card"><h3>Fotografi</h3><p>Cahaya alami dan hangat, latar kayu atau linen krem, fokus pada tekstur (remah roti, crema kopi). Hindari filter dingin/biru dan latar yang ramai.</p></div>
+  </div>
+</section>
+
+<section id="suara">
+  <div class="eyebrow">06 — Tone of Voice</div>
+  <h2>Bicara seperti barista favorit</h2>
+  <p class="lead">Akrab, hangat, dan singkat. Gunakan "kamu", bukan "Anda" di media sosial; di materi formal gunakan "Anda".</p>
+  <div class="grid">
+    <div class="do"><h3>✓ Seperti ini</h3><ul class="list"><li>"Croissant baru keluar oven. Mampir sebentar?"</li><li>"Kopi pagimu sudah kami siapkan dengan sepenuh hati."</li><li>"Terima kasih sudah jadi bagian dari pagi kami."</li></ul></div>
+    <div class="dont"><h3>✗ Hindari</h3><ul class="list"><li>"PROMO TERBATAS!!! BELI SEKARANG!!!"</li><li>Istilah teknis berlebihan tanpa penjelasan</li><li>Nada dingin atau terlalu korporat</li></ul></div>
+  </div>
+</section>
+
+<section id="aplikasi">
+  <div class="eyebrow">07 — Contoh Aplikasi</div>
+  <h2>Brand dalam keseharian</h2>
+  <div class="grid">
+    <div class="mock" style="background:var(--espresso);color:var(--cream)"><div><div class="eyebrow" style="color:var(--crust)">Menu Hari Ini</div><h3 style="color:var(--cream);font-size:1.6rem">Kopi Susu Gumiceli</h3><p style="opacity:.8">Espresso, susu segar, gula aren</p></div><p style="font-family:Fraunces,serif;font-size:1.4rem;color:var(--crust)">Rp 28.000</p></div>
+    <div class="mock" style="background:var(--latte)"><div><div class="eyebrow">Kartu Loyalitas</div><h3>Seduh 9, gratis 1 ☕</h3></div><div style="display:flex;gap:.4rem;flex-wrap:wrap">●●●○○○○○○○</div></div>
+    <div class="mock" style="background:#fff;border:1px solid var(--latte)"><div><div class="eyebrow">Tombol Web</div><h3>Pesan sekarang</h3></div><div style="display:flex;gap:.6rem;flex-wrap:wrap"><span class="btn" style="background:var(--caramel);color:var(--espresso)">Pesan</span><span class="btn" style="border:2px solid var(--espresso);color:var(--espresso)">Lihat Menu</span></div></div>
+  </div>
+  <div class="grid" style="margin-top:1.25rem">
+    <div class="card"><h3>Kemasan</h3><p>Kantong kertas kraft dengan emblem satu warna Espresso; stiker segel bulat Caramel.</p></div>
+    <div class="card"><h3>Gelas</h3><p>Gelas putih/krem dengan emblem di tengah; nama pelanggan ditulis tangan.</p></div>
+    <div class="card"><h3>Media sosial</h3><p>Foto profil: emblem saja di latar Cream. Template feed: foto hangat + teks Fraunces Espresso.</p></div>
+  </div>
+</section>
+
+<section id="larangan">
+  <div class="eyebrow">08 — Do &amp; Don't Logo</div>
+  <h2>Jaga logo tetap utuh</h2>
+  <div class="grid">
+    <div class="do"><h3>✓ Lakukan</h3><ul class="list"><li>Gunakan file asli resolusi tinggi</li><li>Tempatkan di latar terang atau Espresso</li><li>Jaga ruang aman di sekelilingnya</li><li>Skala secara proporsional</li></ul></div>
+    <div class="dont"><h3>✗ Jangan</h3><ul class="list"><li>Meregangkan atau memiringkan logo</li><li>Mengganti warna di luar palet</li><li>Menambah bayangan, outline, atau efek</li><li>Menaruh di atas foto ramai tanpa panel</li><li>Mengubah font wordmark atau tata letaknya</li></ul></div>
+  </div>
+</section>
+
+<footer>© 2026 Gumiceli Coffee &amp; Bakery · Brand Guidelines v1.0</footer>
+</body>
+</html>
